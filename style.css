@@ -1,0 +1,107 @@
+body 
+{
+    margin: 10px;
+}
+table 
+{
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th 
+{
+    background-color: #2A7080;
+    text-align: center;
+    color: whitesmoke;
+}
+
+td 
+{
+    text-align: center;
+    vertical-align: middle;
+}
+
+h1 
+{
+    color: #2A7080;
+    text-align: center;
+}
+
+h2, h3 
+{
+    color: #2A7080;
+}
+
+button 
+{
+    background-color: #2A7080;
+    color: whitesmoke;
+    border: solid;
+}
+
+button:hover 
+{
+    background-color: darkseagreen;
+}
+
+.part_select {
+    padding: 10px;
+    margin: 5px 0;
+}
+
+.part_select label {
+    margin-right: 20px;
+    padding: 5px;
+}
+
+.part_select select, .part_select input {
+    padding: 5px;
+    margin-left: 5px;
+}
+
+
+.nav 
+{
+    padding: 10px;
+    background-color: #2A7080;
+    border-top: 1px solid white;
+    border-bottom: 1px solid white;
+    text-align: center;
+    
+}
+.nav a 
+{
+    margin: 0 30px;
+    color: whitesmoke;
+    font-weight: bold;
+    font-size: large;
+}
+
+
+.post-link 
+{
+    color: #2A7080;
+}
+
+.post-link:visited 
+{
+    color: #2A7080;
+}
+
+.part_add 
+{
+    margin: 10px 0;
+    padding: 10px;
+}
+
+.part_add input, .part_add select 
+{
+   width: 200px;
+}
+
+.part_add label 
+{
+    margin: 5px 0;
+    display: inline-block;
+    width: 200px;
+}
